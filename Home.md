@@ -28,10 +28,10 @@ In this course design, we encountered problems and solved the problem, exercise 
 
 
 # References
-    VGA Controller (VHDL). Created by Scott Larson. (Sep 08, 2017) 
+  VGA Controller (VHDL). Created by Scott Larson. (Sep 08, 2017) 
                  https://eewiki.net/pages/viewpage.action?pageId=15925278
 
-    PS/2 Keyboard Interface (VHDL). Created by Scott Larson. (Sep 08, 2017)
+  PS/2 Keyboard Interface (VHDL). Created by Scott Larson. (Sep 08, 2017)
                  https://eewiki.net/pages/viewpage.action?pageId=28278929
 
-    Whack-A-Mole. https://github.com/brotatos/Whack-A-Mole/tree/master/src
+  Whack-A-Mole. https://github.com/brotatos/Whack-A-Mole/tree/master/src
