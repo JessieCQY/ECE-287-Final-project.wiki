@@ -7,7 +7,7 @@ In this project, we design a simple game with DE2_115 broads which is to test th
    *  To make this project, we used the VGA screen, an external keyboard and a DE2_115 board. The yellow blocks appear on the screen within a moving cursor, every cursor appear 1 seconds on the screen. In the keyboard control module, the player need to press the corresponding keyboard to hit the black block, if the location of keyboard and the location of the black block are the same, and then a correct signal "1" will transmit as output. In the scoring module, it will get the output from the keyboard module. If its output is ‘1’, it will add one. Through the DE2_115 board, the score will appear on the screen on the DE2_115 board. In the music module, each key will correspond to a unique tone.  Through a frequency division module, dividing the frequency of the clock signal, then it will get the different corresponding tones’ frequency. If the signal from the keyboard module shows ‘1’, then there will be a corresponding tone output display on the DE2_115 board, using the earphone to listen to the music.
 
 Top level block diagram
-![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20block%20diagram.jpg)
+![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20diagram.png)
 
 
 * VGA Display
