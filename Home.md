@@ -9,6 +9,8 @@ In this project, we will design a simple game with DE2_115 broads which testing 
    * Separate hardware blocks into different sections (or pages)
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
+![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
+
 # Contribution
    * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
    * Yunhan Hu: seg_decode and vga_block_design;
