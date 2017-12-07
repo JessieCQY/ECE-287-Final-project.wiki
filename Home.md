@@ -7,8 +7,7 @@ In this project, we will design a simple game with DE2_115 broads which testing 
    * Explain your design - Include a top level block diagram
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20block%20diagram.jpg)
    * Separate hardware blocks into different sections (or pages)
-
-
+![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
 # Contribution
    * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
    * Yunhan Hu: seg_decode and vga_block_design;
