@@ -10,9 +10,9 @@ In this project, we will design a simple game with DE2_115 broads which testing 
 
 
 # Contribution
-   1. Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
-   2. Yunhan Hu: seg_decode and vga_block_design;
-   3. Shuhan Feng: ps2 keyboard and clock;
+   * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
+   * Yunhan Hu: seg_decode and vga_block_design;
+   * Shuhan Feng: ps2 keyboard and clock;
 
 # Intellectual Property
      
