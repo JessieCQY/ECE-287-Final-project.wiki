@@ -12,7 +12,7 @@ Top level block diagram
    * Separate hardware blocks into different sections (or pages)
 * VGA Display
  The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design,  the image is 3*3  blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates then the graphics box to yellow.
- We referred to the VHDL code from the eewiki and revised the resolution to 640*480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3*3 matrix.
+ We referred to the VHDL code from the eewiki and revised the resolution to 640x480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3x3 matrix.
 
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
 
@@ -21,6 +21,7 @@ Determine whether the correct signal from keyboard control module is '1',  and t
 
 * Keyboard 
 
+According to the signal that received from the module
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/ps2_keyboard_block_diagram.jpg)
 * 7 Segment Dispaly
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
