@@ -25,8 +25,8 @@ This part connected the keyboard and the DE2_115 board in order to generate the 
 * Score keeper
 According to the signal that received from the keyboard module, determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to be added '1' and display it on the segment display. When the signal is corresponding to the keyboard, the score will be added '1'. 
 
-* 7 Segment Dispaly
-This module takes an 8 bit binary number and outputs a display on the seven segment display on the nexys board. This module is going to take the current score from the previous step and allow the player to see what their score is.
+* 7 Segment Display
+This module takes an 8-bit binary number and outputs a display on the seven segment display on the nexys board. This module is going to take the current score from the previous step and allow the player to see what their score is.
 
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
