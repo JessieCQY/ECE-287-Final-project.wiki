@@ -5,7 +5,7 @@ In this project, we will design a simple game with DE2_115 broads which testing 
 
 # Design 
    * Explain your design - Include a top level block diagram
- 
+ ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
    * Separate hardware blocks into different sections (or pages)
 
 
