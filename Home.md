@@ -5,9 +5,9 @@ In this project, we will design a simple game with DE2_115 broads which testing 
 
 # Design 
    * Explain your design - Include a top level block diagram
-https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Screen%20Shot%202017-12-07%20at%201.42.22%20AM.png
+
    * Separate hardware blocks into different sections (or pages)
-https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Screen%20Shot%202017-12-07%20at%203.03.44%20AM.png
+
 
 # Contribution
    * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
