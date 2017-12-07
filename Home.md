@@ -10,7 +10,8 @@ Top level block diagram
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20block%20diagram.jpg)
 
    * Separate hardware blocks into different sections (or pages)
-
+Score kepper
+Determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to add '1' and display it on the segment display. 
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
