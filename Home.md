@@ -10,12 +10,23 @@ Top level block diagram
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20block%20diagram.jpg)
 
    * Separate hardware blocks into different sections (or pages)
-Score kepper
-Determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to add '1' and display it on the segment display. 
+* VGA Display
+ The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design,  the image is 3*3  blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates then the graphics box to yellow.
+ We referred to the VHDL code from the eewiki and revised the resolution to 640*480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3*3 matrix.
+
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
-![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
-![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
+
+* Score keeper
+Determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to be added '1' and display it on the segment display. When the signal is corresponding to the keyboard, the score will be added '1'. 
+
+* Keyboard 
+
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/ps2_keyboard_block_diagram.jpg)
+* 7 Segment Dispaly
+![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
+* Music block
+![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
+
 # Contribution
    * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
    * Yunhan Hu: seg_decode and vga_block_design;
