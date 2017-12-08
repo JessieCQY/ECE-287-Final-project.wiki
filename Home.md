@@ -1,4 +1,5 @@
 # Introduction
+    
     In this project, we design a simple game by using the keyboard and DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the score. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the yellow blocks will show up in three different-level frequencies. The yellow block will randomly appear in any place in the 3*3 matrix, use 1-9 keyboard to press it and get the score. When press correctly, it will count 1 and add one score to the segment display. Players can press the reset button to restart the game. Before the player gets the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 seconds. After the player gets 19 scores, two yellow blocks also show up twice per 0.25 second. When the player gets 100 points, it will start again.
 
 
