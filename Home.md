@@ -1,5 +1,5 @@
 # Introduction
-In this project, we design a simple game by using the keyboard and DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the score. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the yellow blocks will show up in three different-level frequencies. The yellow block will randomly appear in any place in the 3*3 matrix, use 1-9 keyboard to press it and get score. When press correctly, it will count 1 and add one score on the segment display. Players can press reset button to restart the game. Before the player get the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 second. After the player get 19 score, two yellow blocks also show up twice per 0.25 second. When the player get 100 points, it will start again.
+In this project, we design a simple game by using the keyboard and DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the score. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the yellow blocks will show up in three different-level frequencies. The yellow block will randomly appear in any place in the 3*3 matrix, use 1-9 keyboard to press it and get the score. When press correctly, it will count 1 and add one score to the segment display. Players can press the reset button to restart the game. Before the player gets the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 seconds. After the player gets 19 scores, two yellow blocks also show up twice per 0.25 second. When the player gets 100 points, it will start again.
 
 
 
@@ -12,7 +12,7 @@ Top level block diagram
 
 * VGA Display
       
-The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design, the image is 3x3 blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates, then the graphics box to yellow. The dynamic blocks was determined by the time control code, when the score is smaller than the "9", only set one block to display, after "9" scores, set two blocks to display.
+The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design, the image is 3x3 blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates, then the graphics box to yellow. The dynamic blocks were determined by the time control code, when the score is smaller than the "9", only set one block to display, after "9" scores, set two blocks to display.
 We referred to the VHDL code from the eewiki and revised the resolution to 640x480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3x3 matrix.
 
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
@@ -53,8 +53,8 @@ Using coding of the high and low frequency and the frequency division to get the
    * Possible solution:
              
 # Intellectual Property
-     
-  Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
+   * IP:   
+   * Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
 
 # Conclusion
 
