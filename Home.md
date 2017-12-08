@@ -11,29 +11,29 @@ Top level block diagram
 
 
 * VGA Display
- The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design, the image is 3x3 blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates, then the graphics box to yellow. The dynamic blocks was determined by the time control code, when the score is smaller than the "9", only set one block to display, after "9" scores, set two blocks to display.
-  We referred to the VHDL code from the eewiki and revised the resolution to 640x480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3x3 matrix.
+      The VGA controller uses a 640x480 resolution with a 25.175Hz refresh rate, which is smaller than the maximum resolution of the monitor (1280x1024) used. All these pixels are provided directly by the FPGA. This defines the starting coordinates of a block of dynamic in VGA, and the pixels of each block. The controller contains two counters. One counter controls the horizontal timing signal, and the other controls the vertical timing signal. In this design, the image is 3x3 blocks, and each has 30 pixels. With the dynamic blocks, first, judge the coordinates and update the coordinates, then the graphics box to yellow. The dynamic blocks was determined by the time control code, when the score is smaller than the "9", only set one block to display, after "9" scores, set two blocks to display.
+      We referred to the VHDL code from the eewiki and revised the resolution to 640x480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3x3 matrix.
 
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
 
 * Keyboard 
-This part connected the keyboard and the DE2_115 board in order to generate the corresponding signal. First, register the generated data from the keyboard. When detecting the keyboard's clock falling edge, then get the data sample. It needs to capture the key code value on falling edge. Then come out the corresponding keyboard signal to the board. "The keyboard provides both the clock and data." The component outputs the received ps2 codes and sets the ps2's new code signal.
- We referred the code from the eewiki and revised the key that we wanted to use.
+      This part connected the keyboard and the DE2_115 board in order to generate the corresponding signal. First, register the generated data from the keyboard. When detecting the keyboard's clock falling edge, then get the data sample. It needs to capture the key code value on falling edge. Then come out the corresponding keyboard signal to the board. "The keyboard provides both the clock and data." The component outputs the received ps2 codes and sets the ps2's new code signal.
+      We referred the code from the eewiki and revised the key that we wanted to use.
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/ps2_keyboard_block_diagram.jpg)
 
 * Scorekeeper
-According to the signal that received from the keyboard module, determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to be added '1' and display it on the segment display. When the signal is corresponding to the keyboard, the score will be added '1'. 
+      According to the signal that received from the keyboard module, determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to be added '1' and display it on the segment display. When the signal is corresponding to the keyboard, the score will be added '1'. 
 
 * 7 Segment Display
-This module takes an 8-bit binary number and outputs a display on the seven segment display on the board. This module is going to take the current score from the previous step and allow the player to see what their score is.
+      This module takes an 8-bit binary number and outputs a display on the seven segment display on the board. This module is going to take the current score from the previous step and allow the player to see what their score is.
 
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
 
 
 * Music block
-Using coding of the high and low frequency and the frequency division to get the frequency of every tone. When the keyboard signal corresponding the music signal, there will have the sound output. We could not achieve audio function, there had some bugs in this program.
+      Using coding of the high and low frequency and the frequency division to get the frequency of every tone. When the keyboard signal corresponding the music signal, there will have the sound output. We could not achieve audio function, there had some bugs in this program.
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
 
