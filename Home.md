@@ -65,7 +65,8 @@ In this project, we design a simple game by using the keyboard and DE2_115 broad
    
           
 # Intellectual Property
-   * IP:   
+   * IP: Except some part of the VGA display and ps2 keyboard, we referred to the Internet and revised it.
+         The details have been labled in the code file.
    * Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
 
 
