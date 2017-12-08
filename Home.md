@@ -7,7 +7,7 @@ In this project, we design a simple game by using the keyboard and DE2_115 broad
 # Design 
    *  To make this project, we used the VGA screen, an external keyboard, and a DE2_115 board. The yellow blocks appear on the screen within a moving cursor, every cursor appears 1 seconds on the screen. In the keyboard control module, the player needs to press the corresponding keyboard to hit the black block, if the location of the keyboard and the location of the black block are the same, and then a correct signal "1" will transmit as output. In the scoring module, it will get the output from the keyboard module. If its output is ‘1’, it will add one. Through the DE2_115 board, the score will appear on the screen on the DE2_115 board. In the music module, each key will correspond to a unique tone.  Through a frequency division module, dividing the frequency of the clock signal, then it will get the different corresponding tones’ frequency. If the signal from the keyboard module shows ‘1’, then there will be a corresponding tone output display on the DE2_115 board, using the earphone to listen to the music.
 
-    The following is our top-level block diagram.
+The following is our top-level block diagram.
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20Levle%20Diagram.jpg)
 
 
@@ -60,13 +60,14 @@ In this project, we design a simple game by using the keyboard and DE2_115 broad
 
 # Known Issues 
    * Issues: 1. Only some keyboards had the signal to the scorekeeper.
+             
              2. The music module cannot output the tone.
-   * Possible solution:
+     We didn't know how to fix these issues.
    
           
 # Intellectual Property
    * IP: Except some part of the VGA display and ps2 keyboard, we referred to the Internet and revised it.
-         The details have been labled in the code file.
+         The details have been labeled in the code file.
    * Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
 
 
