@@ -60,7 +60,8 @@ The following is our top-level block diagram.
 
 # Known Issues 
    * Issues: 1. Only some keyboards had the signal to the scorekeeper.
-             2. The music module cannot output the tone.
+             
+2. The music module cannot output the tone.
      We didn't know how to fix these issues.
    
           
