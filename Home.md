@@ -1,13 +1,15 @@
 # Introduction
-    In this project, we design a simple game by using the keyboard and DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the score. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the yellow blocks will show up in three different-level frequencies. The yellow block will randomly appear in any place in the 3*3 matrix, use 1-9 keyboard to press it and get the score. When press correctly, it will count 1 and add one score to the segment display. Players can press the reset button to restart the game. Before the player gets the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 seconds. After the player gets 19 scores, two yellow blocks also show up twice per 0.25 second. When the player gets 100 points, it will start again.
+    
+In this project, we design a simple game by using the keyboard and DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the score. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the yellow blocks will show up in three different-level frequencies. The yellow block will randomly appear in any place in the 3*3 matrix, use 1-9 keyboard to press it and get the score. When press correctly, it will count 1 and add one score to the segment display. Players can press the reset button to restart the game. Before the player gets the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 seconds. After the player gets 19 scores, two yellow blocks also show up twice per 0.25 second. When the player gets 100 points, it will start again.
 
 
 
 # Design 
    *  To make this project, we used the VGA screen, an external keyboard, and a DE2_115 board. The yellow blocks appear on the screen within a moving cursor, every cursor appears 1 seconds on the screen. In the keyboard control module, the player needs to press the corresponding keyboard to hit the black block, if the location of the keyboard and the location of the black block are the same, and then a correct signal "1" will transmit as output. In the scoring module, it will get the output from the keyboard module. If its output is ‘1’, it will add one. Through the DE2_115 board, the score will appear on the screen on the DE2_115 board. In the music module, each key will correspond to a unique tone.  Through a frequency division module, dividing the frequency of the clock signal, then it will get the different corresponding tones’ frequency. If the signal from the keyboard module shows ‘1’, then there will be a corresponding tone output display on the DE2_115 board, using the earphone to listen to the music.
 
-The following is our top-level block diagram.
+    The following is our top-level block diagram.
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20Levle%20Diagram.jpg)
+
 
 
 * **VGA Display**
@@ -16,6 +18,7 @@ The following is our top-level block diagram.
     We referred to the VHDL code from the eewiki and revised the resolution to 640x480 in order to suit our lab monitor. Adding the images and the elements that we need in our 3x3 matrix.
 
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
+
 
 
 * **Keyboard** 
@@ -37,7 +40,6 @@ The following is our top-level block diagram.
       
     This module takes an 8-bit binary number and outputs a display on the seven segment display on the board. This module is going to take the current score from the previous step and allow the player to see what their score is.
 
-
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
 
 
@@ -47,6 +49,7 @@ The following is our top-level block diagram.
     Using coding of the high and low frequency and the frequency division to get the frequency of every tone. When the keyboard signal corresponding the music signal, there will have the sound output. We could not achieve audio function, there had some bugs in this program.
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
+
 
 
 # Contribution
@@ -59,10 +62,13 @@ The following is our top-level block diagram.
    * Issues: 1. Only some keyboards had the signal to the scorekeeper.
              2. The music module cannot output the tone.
    * Possible solution:
-             
+   
+          
 # Intellectual Property
    * IP:   
    * Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
+
+
 
 # Conclusion
 
