@@ -1,13 +1,13 @@
 # Introduction
-In this project, we design a simple game with DE2_115 broads which is to test the player’s reaction. On the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the point. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the blocks will show up in 3 different-level frequencies. Before the player get the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 second. After the player get 19 score, two yellow blocks also show up twice per 0.25 second.
+In this project, we design a simple game with DE2_115 broads which is to test the player’s reaction. There is a 3x3 matrix on the screen, some yellow blocks will suddenly occur on the screen. And the players would be required to hit the yellow blocks by using the keyboard to get the point. To accomplish this operation, we use VHDL to drive the VGA to connect the DE2_115 and the screen. And the blocks will show up in 3 different-level frequencies. Before the player gets the 9 points, one yellow block shows up per second. From 9 to 19 points, two yellow blocks show up twice per 0.5 seconds. After the player gets 19 scores, two yellow blocks also show up twice per 0.25 second.
 
 
 
 # Design 
-   *  To make this project, we used the VGA screen, an external keyboard and a DE2_115 board. The yellow blocks appear on the screen within a moving cursor, every cursor appear 1 seconds on the screen. In the keyboard control module, the player need to press the corresponding keyboard to hit the black block, if the location of keyboard and the location of the black block are the same, and then a correct signal "1" will transmit as output. In the scoring module, it will get the output from the keyboard module. If its output is ‘1’, it will add one. Through the DE2_115 board, the score will appear on the screen on the DE2_115 board. In the music module, each key will correspond to a unique tone.  Through a frequency division module, dividing the frequency of the clock signal, then it will get the different corresponding tones’ frequency. If the signal from the keyboard module shows ‘1’, then there will be a corresponding tone output display on the DE2_115 board, using the earphone to listen to the music.
+   *  To make this project, we used the VGA screen, an external keyboard, and a DE2_115 board. The yellow blocks appear on the screen within a moving cursor, every cursor appears 1 seconds on the screen. In the keyboard control module, the player needs to press the corresponding keyboard to hit the black block, if the location of the keyboard and the location of the black block are the same, and then a correct signal "1" will transmit as output. In the scoring module, it will get the output from the keyboard module. If its output is ‘1’, it will add one. Through the DE2_115 board, the score will appear on the screen on the DE2_115 board. In the music module, each key will correspond to a unique tone.  Through a frequency division module, dividing the frequency of the clock signal, then it will get the different corresponding tones’ frequency. If the signal from the keyboard module shows ‘1’, then there will be a corresponding tone output display on the DE2_115 board, using the earphone to listen to the music.
 
 Top level block diagram
-![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Top%20level%20diagram.png)
+
 
 
 * VGA Display
@@ -17,16 +17,16 @@ Top level block diagram
 ![VGA Display](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/block_diagram.jpg)
 
 * Keyboard 
-This part connected the keyboard and the DE2_115 board in order to generate the corresponding signal. First, register the generated data from the keyboard. When detect the keyboard's clock falling edge, then get the data sample. It need to capture the key code value on falling edge. Then come out the corresponding keyboard signal to the board. "The keyboard provides both the clock and data." The component outputs the received ps2 codes and sets the ps2's new code signal.
+This part connected the keyboard and the DE2_115 board in order to generate the corresponding signal. First, register the generated data from the keyboard. When detecting the keyboard's clock falling edge, then get the data sample. It needs to capture the key code value on falling edge. Then come out the corresponding keyboard signal to the board. "The keyboard provides both the clock and data." The component outputs the received ps2 codes and sets the ps2's new code signal.
  We referred the code from the eewiki and revised the key that we wanted to use.
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/ps2_keyboard_block_diagram.jpg)
 
-* Score keeper
+* Scorekeeper
 According to the signal that received from the keyboard module, determine whether the correct signal from keyboard control module is '1',  and then determine whether the score need to be added '1' and display it on the segment display. When the signal is corresponding to the keyboard, the score will be added '1'. 
 
 * 7 Segment Display
-This module takes an 8-bit binary number and outputs a display on the seven segment display on the nexys board. This module is going to take the current score from the previous step and allow the player to see what their score is.
+This module takes an 8-bit binary number and outputs a display on the seven segment display on the board. This module is going to take the current score from the previous step and allow the player to see what their score is.
 
 
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/7%20segment%20diagram%20.jpg)
@@ -38,18 +38,23 @@ Using coding of the high and low frequency and the frequency division to get the
 ![](https://github.com/JessieCQY/ECE-287-Final-project/blob/master/Music%20part%20diagram.jpg)
 
 # Contribution
-   * Jessie Cheng: VGAcode and vga_game_control, tone and frequency division;
+   * Jessie Cheng: vgacode and vga_game_control, tone and frequency division;
    * Yunhan Hu: seg_decode and vga_block_design;
    * Shuhan Feng: ps2 keyboard and clock;
 
+# Known Issues 
+   * Issues: 1. Only some keyboards had the signal to the scorekeeper.
+             2. The music module cannot output the tone.
+   * Possible solution:
+             
 # Intellectual Property
      
   Merits: The VGA display part was helped from Runqiu Hu, he taught us how to change the resolution.
 
 # Conclusion
 
-Our project design is a very classic subject which is a kind of keyboard game. Because we think that it is relatively simple that just achieve the function on the DE2_115, in order to increase the difficulty, we add the display and the keyboard peripherals to enhance the functionality and variety. That can also better to exercise our practical ability
-At the beginning of the design ,we discussed what part that the game should include, each part should corresponds to one or more modules of the program. The result of the discussion is that the functions are mainly divided into the keyboard and the scoring, wherein the squares appear randomly and are generated by the pseudo-random numbers. So the corresponding parts include the frequency division module, the keyboard control module, the scorer module, VGA display module, audio module, segments display module, clock module. We first typed and compiled each part, continuously modified and debugged, each module separately from the election. Then connect the various modules in the main code, debug and improve it. Through this design, the audio part cannot achieve its function. We still need more effort to fix it.
+Our project design is a very classic subject which is a kind of keyboard game. Because we think that it is relatively simple that just achieve the function on the DE2_115, in order to increase the difficulty, we add the display and the keyboard peripherals to enhance the functionality and variety. That can also better to exercise our practical ability.
+At the beginning of the design, we discussed what part that the game should include, each part should correspond to one or more modules of the program. The result of the discussion is that the functions are mainly divided into the keyboard and the scoring, wherein the squares appear randomly and are generated by the pseudo-random numbers. So the corresponding parts include the frequency division module, the keyboard control module, the scorer module, VGA display module, audio module, segments display module, clock module. We first typed and compiled each part, continuously modified and debugged, each module separately from the election. Then connect the various modules in the main code, debug and improve it. Through this design, the audio part cannot achieve its function. We still need more effort to fix it.
 In this course design, we encountered problems and solved the problem, exercise our ability to apply knowledge into practice
 
 
